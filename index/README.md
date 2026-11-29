@@ -210,6 +210,12 @@ Automated problem index categorized by algorithmic taxonomy.
 |---|---|---|---|
 | Shortest Path Cleanup Bitmask | `O(V + E)` | `O(V + E)` | [shortest_path_cleanup_bitmask.cpp](../Graphs/shortest_path_cleanup_bitmask.cpp) |
 
+## Graphs / Bitset-Accelerated DSU
+
+| Problem | Time Complexity | Space Complexity | File |
+|---|---|---|---|
+| Process Restricted Friend Requests | `O(Q * (N / 64)) -> 64-bit word-level bitwise AND/OR replaces O(Q * R) restriction scans.` | `O(N * (N / 64)) -> Compact bitsets (~256KB max) fitting cleanly inside L2 CPU cache.` | [process_restricted_friend_requests.cpp](../Graphs/process_restricted_friend_requests.cpp) |
+
 ## Graphs / DFS
 
 | Problem | Time Complexity | Space Complexity | File |

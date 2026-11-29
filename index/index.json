@@ -273,6 +273,13 @@
     "file": "Greedy/maximum_sum_of_squares_of_k_elements.py"
   },
   {
+    "problem_name": "Process Restricted Friend Requests",
+    "category": "Graphs / Bitset-Accelerated DSU",
+    "time_complexity": "O(Q * (N / 64)) -> 64-bit word-level bitwise AND/OR replaces O(Q * R) restriction scans.",
+    "space_complexity": "O(N * (N / 64)) -> Compact bitsets (~256KB max) fitting cleanly inside L2 CPU cache.",
+    "file": "Graphs/process_restricted_friend_requests.cpp"
+  },
+  {
     "problem_name": "Count Islands With Total Value Divisible by K",
     "category": "Graphs / Iterative DFS",
     "time_complexity": "O(m * n) -> Pure bare-metal iterative traversal. Bypasses all recursive call stack allocations.",
