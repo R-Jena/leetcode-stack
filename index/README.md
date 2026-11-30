@@ -131,6 +131,12 @@ Automated problem index categorized by algorithmic taxonomy.
 |---|---|---|---|
 | Minimum Operations to Make k Subarrays Equal | `O(N log(N) + K * N) -> N log N for coordinate compressed BIT sliding window, and K*N for the DP transitions.` | `O(N) -> Purely flat 1D arrays for DP, BIT, and frequency counting. Zero 2D grid bloat.` | [min_ops_k_equal_subarrays.go](../Dynamic_Programming/min_ops_k_equal_subarrays.go) |
 
+## Design / Direct-Address Table
+
+| Problem | Time Complexity | Space Complexity | File |
+|---|---|---|---|
+| Apply Discount Every n Orders | `O(M) -> O(P) constructor + O(M) per GetBill() with O(1) array indexing and zero modulo.` | `O(1) -> Fixed [201]int array embedded directly in the struct. Absolute zero heap allocations.` | [apply_discount_every_n_orders.go](../Arrays/apply_discount_every_n_orders.go) |
+
 ## Dynamic Programming
 
 | Problem | Time Complexity | Space Complexity | File |
