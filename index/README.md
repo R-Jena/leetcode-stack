@@ -72,6 +72,12 @@ Automated problem index categorized by algorithmic taxonomy.
 |---|---|---|---|
 | Smallest Unique Subarray | `O(N log^2 N) -> Precomputed O(N) prefix hashes + Binary Search with flat uint64_t sort.` | `O(N) -> Pre-allocated flat arrays and single reused hash buffer. Zero unordered_map overhead.` | [smallest_unique_subarray.cpp](../Binary_Search/smallest_unique_subarray.cpp) |
 
+## Binary Search / Inclusion-Exclusion Principle
+
+| Problem | Time Complexity | Space Complexity | File |
+|---|---|---|---|
+| Ugly Number III | `O(log(2 * 10^9)) -> At most 31 binary search iterations with O(1) inclusion-exclusion.` | `O(1) -> Strictly 64-bit CPU registers. Absolute zero heap allocations.` | [ugly_number_iii.cpp](../Binary_Search/ugly_number_iii.cpp) |
+
 ## Binary_Search
 
 | Problem | Time Complexity | Space Complexity | File |
