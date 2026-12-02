@@ -240,6 +240,12 @@ Automated problem index categorized by algorithmic taxonomy.
 |---|---|---|---|
 | Check if There Is a Valid Parentheses String Path | `O(m * n * (m + n))` | `O(m * n * (m + n))` | [check_valid_parentheses_path.cpp](../Graphs/check_valid_parentheses_path.cpp) |
 
+## Graphs / DSU & Linear Counting Sort
+
+| Problem | Time Complexity | Space Complexity | File |
+|---|---|---|---|
+| Smallest String With Swaps | `O(P * alpha(N) + N) -> Path-compressed DSU + O(N) counting sort replacing O(N log N) sorting.` | `O(N) -> Flat contiguous slices only. Zero hash maps or slice-of-slices GC overhead.` | [smallest_string_with_swaps.go](../Graphs/smallest_string_with_swaps.go) |
+
 ## Graphs / Dijkstra / State-Space DP
 
 | Problem | Time Complexity | Space Complexity | File |

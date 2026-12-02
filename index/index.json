@@ -322,6 +322,13 @@
     "file": "Graphs/number_of_closed_islands.go"
   },
   {
+    "problem_name": "Smallest String With Swaps",
+    "category": "Graphs / DSU & Linear Counting Sort",
+    "time_complexity": "O(P * alpha(N) + N) -> Path-compressed DSU + O(N) counting sort replacing O(N log N) sorting.",
+    "space_complexity": "O(N) -> Flat contiguous slices only. Zero hash maps or slice-of-slices GC overhead.",
+    "file": "Graphs/smallest_string_with_swaps.go"
+  },
+  {
     "problem_name": "Maximum K to Sort a Permutation",
     "category": "Bit Manipulation",
     "time_complexity": "O(N) -> Pure linear scan with zero-state short-circuiting.",
