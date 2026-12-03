@@ -287,6 +287,13 @@
     "file": "Graphs/process_restricted_friend_requests.cpp"
   },
   {
+    "problem_name": "Sort Items by Groups Respecting Dependencies",
+    "category": "Graphs / Dual Topological Sort (Kahn's BFS, Flat Adjacency Arrays)",
+    "time_complexity": "O(N + M + E) -> Two linear passes of Kahn's algorithm over item and group graphs.",
+    "space_complexity": "O(N + M + E) -> Contiguous flat arrays and one shared array queue. No vector-of-vectors for the internal graphs.",
+    "file": "Graphs/sort_items_by_groups_respecting_dependencies.cpp"
+  },
+  {
     "problem_name": "Count Islands With Total Value Divisible by K",
     "category": "Graphs / Iterative DFS",
     "time_complexity": "O(m * n) -> Pure bare-metal iterative traversal. Bypasses all recursive call stack allocations.",

@@ -252,6 +252,12 @@ Automated problem index categorized by algorithmic taxonomy.
 |---|---|---|---|
 | Minimum Total Edge Weight Valid Path | `O(E log (N*K)) -> Custom bare-metal min-heap with CSR graph for 0ms overhead.` | `O(N * K + E) -> Flattened 1D distance array and flat edges. Strictly zero heap re-allocations during traversal.` | [minimum_weight_valid_path.go](../Graphs/minimum_weight_valid_path.go) |
 
+## Graphs / Dual Topological Sort (Kahn's BFS, Flat Adjacency Arrays)
+
+| Problem | Time Complexity | Space Complexity | File |
+|---|---|---|---|
+| Sort Items by Groups Respecting Dependencies | `O(N + M + E) -> Two linear passes of Kahn's algorithm over item and group graphs.` | `O(N + M + E) -> Contiguous flat arrays and one shared array queue. No vector-of-vectors for the internal graphs.` | [sort_items_by_groups_respecting_dependencies.cpp](../Graphs/sort_items_by_groups_respecting_dependencies.cpp) |
+
 ## Graphs / Iterative DFS
 
 | Problem | Time Complexity | Space Complexity | File |
