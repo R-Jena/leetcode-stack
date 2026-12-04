@@ -585,6 +585,12 @@ Automated problem index categorized by algorithmic taxonomy.
 |---|---|---|---|
 | Minimum Number of Changes to Make Binary String Beautiful | `O(N) -> Pure linear scan jumping 2 bytes at a time.` | `O(1) -> Absolute zero heap allocations, pure CPU register logic.` | [min_changes_to_make_binary_string_beautiful.go](../Strings/min_changes_to_make_binary_string_beautiful.go) |
 
+## Strings / Linear Scan
+
+| Problem | Time Complexity | Space Complexity | File |
+|---|---|---|---|
+| Smallest Matching Mirror Index | `O(N) -> Single linear pass with immediate early exit on the first mirror match.` | `O(1) -> Constant space using only a loop index. Zero heap allocations.` | [smallest_matching_mirror_index.go](../Strings/smallest_matching_mirror_index.go) |
+
 ## Strings / Single-Pass Scan
 
 | Problem | Time Complexity | Space Complexity | File |

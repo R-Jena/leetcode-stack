@@ -1071,6 +1071,13 @@
     "file": "Strings/maximum_nesting_depth.cpp"
   },
   {
+    "problem_name": "Smallest Matching Mirror Index",
+    "category": "Strings / Linear Scan",
+    "time_complexity": "O(N) -> Single linear pass with immediate early exit on the first mirror match.",
+    "space_complexity": "O(1) -> Constant space using only a loop index. Zero heap allocations.",
+    "file": "Strings/smallest_matching_mirror_index.go"
+  },
+  {
     "problem_name": "Count And Say",
     "category": "Strings",
     "time_complexity": "O(N)",
