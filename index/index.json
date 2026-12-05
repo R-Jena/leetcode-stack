@@ -602,6 +602,13 @@
     "file": "Stacks/valid_parentheses.py"
   },
   {
+    "problem_name": "Resulting String After Adjacent Removals",
+    "category": "Stacks / In-Place Two-Pointer Stack",
+    "time_complexity": "O(N) -> Single linear pass; each character is pushed and popped at most once.",
+    "space_complexity": "O(1) -> In-place stack directly inside the input string buffer. Zero extra heap allocations.",
+    "file": "Stacks/resulting_string_after_adjacent_removals.cpp"
+  },
+  {
     "problem_name": "Brace Expansion II",
     "category": "Stack / Parser",
     "time_complexity": "O(N + K log K) - N is string len, K is output size",

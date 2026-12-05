@@ -545,6 +545,12 @@ Automated problem index categorized by algorithmic taxonomy.
 | Longest Valid Parentheses | `O(N)` | `O(1)` | [longest_valid_parentheses_stack_bypass.py](../Two_Pointers/longest_valid_parentheses_stack_bypass.py) |
 | Valid Parentheses | `O(N)` | `O(1)` | [valid_parentheses.go](../Stacks/valid_parentheses.go) |
 
+## Stacks / In-Place Two-Pointer Stack
+
+| Problem | Time Complexity | Space Complexity | File |
+|---|---|---|---|
+| Resulting String After Adjacent Removals | `O(N) -> Single linear pass; each character is pushed and popped at most once.` | `O(1) -> In-place stack directly inside the input string buffer. Zero extra heap allocations.` | [resulting_string_after_adjacent_removals.cpp](../Stacks/resulting_string_after_adjacent_removals.cpp) |
+
 ## String Manipulation / Hash Map
 
 | Problem | Time Complexity | Space Complexity | File |
