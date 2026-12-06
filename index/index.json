@@ -294,6 +294,13 @@
     "file": "Graphs/sort_items_by_groups_respecting_dependencies.cpp"
   },
   {
+    "problem_name": "Valid Arrangement of Pairs",
+    "category": "Graphs / Eulerian Path (Hierholzer's Algorithm)",
+    "time_complexity": "O(E) -> Single linear pass to build flat graph + iterative Hierholzer traversal.",
+    "space_complexity": "O(E) -> Flat forward-star edge array and zero-copy reuse of input pair slices.",
+    "file": "Graphs/valid_arrangement_of_pairs.go"
+  },
+  {
     "problem_name": "Count Islands With Total Value Divisible by K",
     "category": "Graphs / Iterative DFS",
     "time_complexity": "O(m * n) -> Pure bare-metal iterative traversal. Bypasses all recursive call stack allocations.",

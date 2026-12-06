@@ -258,6 +258,12 @@ Automated problem index categorized by algorithmic taxonomy.
 |---|---|---|---|
 | Sort Items by Groups Respecting Dependencies | `O(N + M + E) -> Two linear passes of Kahn's algorithm over item and group graphs.` | `O(N + M + E) -> Contiguous flat arrays and one shared array queue. No vector-of-vectors for the internal graphs.` | [sort_items_by_groups_respecting_dependencies.cpp](../Graphs/sort_items_by_groups_respecting_dependencies.cpp) |
 
+## Graphs / Eulerian Path (Hierholzer's Algorithm)
+
+| Problem | Time Complexity | Space Complexity | File |
+|---|---|---|---|
+| Valid Arrangement of Pairs | `O(E) -> Single linear pass to build flat graph + iterative Hierholzer traversal.` | `O(E) -> Flat forward-star edge array and zero-copy reuse of input pair slices.` | [valid_arrangement_of_pairs.go](../Graphs/valid_arrangement_of_pairs.go) |
+
 ## Graphs / Iterative DFS
 
 | Problem | Time Complexity | Space Complexity | File |
