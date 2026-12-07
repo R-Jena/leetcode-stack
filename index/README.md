@@ -302,6 +302,12 @@ Automated problem index categorized by algorithmic taxonomy.
 |---|---|---|---|
 | Minimum Score by Changing Two Elements | `O(N) -> Bypasses O(N log N) sorting by tracking top-3 and bottom-3 in one linear scan.` | `O(1) -> Strictly 6 integer registers. Absolute zero heap allocations.` | [minimum_score_by_changing_two_elements.go](../Greedy/minimum_score_by_changing_two_elements.go) |
 
+## Greedy / Single-Pass Lookahead
+
+| Problem | Time Complexity | Space Complexity | File |
+|---|---|---|---|
+| Minimum Number of Food Buckets to Feed the Hamsters | `O(N) -> Single read-only linear pass with greedy index jumping.` | `O(1) -> Pure CPU register variables. Zero string mutations or heap allocations.` | [minimum_no_of_food_buckets_to_feed_the_hamsters.cpp](../Greedy/minimum_no_of_food_buckets_to_feed_the_hamsters.cpp) |
+
 ## Greedy / State Space
 
 | Problem | Time Complexity | Space Complexity | File |

@@ -168,6 +168,13 @@
     "file": "Dynamic_Programming/min_changes_to_make_k_semi_palindromes.go"
   },
   {
+    "problem_name": "Minimum Number of Food Buckets to Feed the Hamsters",
+    "category": "Greedy / Single-Pass Lookahead",
+    "time_complexity": "O(N) -> Single read-only linear pass with greedy index jumping.",
+    "space_complexity": "O(1) -> Pure CPU register variables. Zero string mutations or heap allocations.",
+    "file": "Greedy/minimum_no_of_food_buckets_to_feed_the_hamsters.cpp"
+  },
+  {
     "problem_name": "Jump Game",
     "category": "Greedy",
     "time_complexity": "O(N)",
