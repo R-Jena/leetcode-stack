@@ -1015,6 +1015,13 @@
     "file": "Matrices/count_servers_that_communicate.go"
   },
   {
+    "problem_name": "Minimum Average Difference",
+    "category": "Prefix Sum / Running Sum",
+    "time_complexity": "O(N) -> Two linear passes with immediate early exit if average difference hits 0.",
+    "space_complexity": "O(1) -> Strictly register variables (int64). Zero heap allocations.",
+    "file": "Prefix_Sum/minimum_average_difference.go"
+  },
+  {
     "problem_name": "Smallest Stable Index",
     "category": "Prefix_Sum",
     "time_complexity": "O(N)",

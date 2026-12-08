@@ -472,6 +472,12 @@ Automated problem index categorized by algorithmic taxonomy.
 |---|---|---|---|
 | Product of the Last K Numbers | `O(1) -> Amortized constant time for add() and strict O(1) for getProduct().` | `O(N) -> Stores cumulative non-zero prefix products since the last zero.` | [product_of_the_last_k_numbers.cpp](../Prefix_Sum/product_of_the_last_k_numbers.cpp) |
 
+## Prefix Sum / Running Sum
+
+| Problem | Time Complexity | Space Complexity | File |
+|---|---|---|---|
+| Minimum Average Difference | `O(N) -> Two linear passes with immediate early exit if average difference hits 0.` | `O(1) -> Strictly register variables (int64). Zero heap allocations.` | [minimum_average_difference.go](../Prefix_Sum/minimum_average_difference.go) |
+
 ## Prefix_Sum
 
 | Problem | Time Complexity | Space Complexity | File |
