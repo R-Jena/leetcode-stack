@@ -597,6 +597,12 @@ Automated problem index categorized by algorithmic taxonomy.
 |---|---|---|---|
 | Calculate Digit Sum of a String | `O(N log N) -> At each round, the string size shrinks. Max rounds is logarithmic.` | `O(N) -> Reusing a single byte slice buffer for the next round. Minimal GC overhead.` | [digit_sum_of_string.go](../Strings/digit_sum_of_string.go) |
 
+## Strings / Direct-Address Lookup Matrix
+
+| Problem | Time Complexity | Space Complexity | File |
+|---|---|---|---|
+| Match Substring After Replacement | `O(N * M + K) -> K = mappings.size(). Tight L1-cache sliding match with immediate mismatch break.` | `O(1) -> Fixed 16KB stack-allocated ASCII transition table (bool[128][128]). Zero heap allocations.` | [match_substring_after_replacement.cpp](../Strings/match_substring_after_replacement.cpp) |
+
 ## Strings / Greedy
 
 | Problem | Time Complexity | Space Complexity | File |

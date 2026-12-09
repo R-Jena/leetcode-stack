@@ -1155,6 +1155,13 @@
     "file": "Strings/zigzag_conversion.cpp"
   },
   {
+    "problem_name": "Match Substring After Replacement",
+    "category": "Strings / Direct-Address Lookup Matrix",
+    "time_complexity": "O(N * M + K) -> K = mappings.size(). Tight L1-cache sliding match with immediate mismatch break.",
+    "space_complexity": "O(1) -> Fixed 16KB stack-allocated ASCII transition table (bool[128][128]). Zero heap allocations.",
+    "file": "Strings/match_substring_after_replacement.cpp"
+  },
+  {
     "problem_name": "Maximum Good Integer (maxSumOfSquares)",
     "category": "Math / Greedy String Construction",
     "time_complexity": "O(N) - Hardware-level memory fill",
