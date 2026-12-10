@@ -22,6 +22,12 @@ Automated problem index categorized by algorithmic taxonomy.
 |---|---|---|---|
 | Find the Distance Value Between Two Arrays | `O(M log M + N log M) -> In-place sort of arr2 followed by O(log M) binary search per element in arr1.` | `O(1) auxiliary -> Pure scalar variables and pointers, zero heap allocations.` | [distance_values_between_two_arrays.go](../Arrays/distance_values_between_two_arrays.go) |
 
+## Arrays / Direct-Address Table
+
+| Problem | Time Complexity | Space Complexity | File |
+|---|---|---|---|
+| Replace Elements in an Array | `O(N + M) -> Single pass to index values and single pass to apply operations in O(1) each.` | `O(V) -> Static BSS int32 array (4MB) reused across calls. Zero heap allocations or memset overhead.` | [replace_elements_in_an_array.go](../Arrays/replace_elements_in_an_array.go) |
+
 ## Arrays / Math
 
 | Problem | Time Complexity | Space Complexity | File |
