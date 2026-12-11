@@ -669,6 +669,12 @@ Automated problem index categorized by algorithmic taxonomy.
 |---|---|---|---|
 | Longest Valid Parentheses | `O(N)` | `O(1) - Pure Bare-Metal Execution` | [longest_valid_parentheses.cpp](../Two_Pointers/longest_valid_parentheses.cpp) |
 
+## Two Pointers / 2-State Register DP
+
+| Problem | Time Complexity | Space Complexity | File |
+|---|---|---|---|
+| Subsequence With At Most One Replacement | `O(M) -> Single linear pass over t with immediate early exit once s is matched.` | `O(1) -> Strictly two integer registers (p0, p1). Zero prefix/suffix arrays or heap allocations.` | [subsequence_with_at_most_one_replacement.cpp](../Two_Pointers/subsequence_with_at_most_one_replacement.cpp) |
+
 ## Two_Pointers
 
 | Problem | Time Complexity | Space Complexity | File |

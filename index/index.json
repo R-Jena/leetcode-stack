@@ -1232,6 +1232,13 @@
     "file": "Two_Pointers/container_with_most_water.go"
   },
   {
+    "problem_name": "Subsequence With At Most One Replacement",
+    "category": "Two Pointers / 2-State Register DP",
+    "time_complexity": "O(M) -> Single linear pass over t with immediate early exit once s is matched.",
+    "space_complexity": "O(1) -> Strictly two integer registers (p0, p1). Zero prefix/suffix arrays or heap allocations.",
+    "file": "Two_Pointers/subsequence_with_at_most_one_replacement.cpp"
+  },
+  {
     "problem_name": "Rm Duplicates",
     "category": "Two_Pointers",
     "time_complexity": "O(N)",
