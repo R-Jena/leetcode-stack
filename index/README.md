@@ -296,6 +296,12 @@ Automated problem index categorized by algorithmic taxonomy.
 |---|---|---|---|
 | Minimum Sum of Squared Difference | `O(N + max_diff)` | `O(max_diff) - Zero Heap Allocation` | [min_sum_squared_diff.py](../Greedy/min_sum_squared_diff.py) |
 
+## Greedy / Math
+
+| Problem | Time Complexity | Space Complexity | File |
+|---|---|---|---|
+| Maximum Product of Three Elements After One Replacement | `O(N) -> Single linear pass tracking the top two absolute values.` | `O(1) -> Strictly two register variables (max1, max2). Zero sorting or heap allocations.` | [maximum_product_of_three_elements_after_one_replacement.go](../Greedy/maximum_product_of_three_elements_after_one_replacement.go) |
+
 ## Greedy / Ordered Map & Multiple Counting
 
 | Problem | Time Complexity | Space Complexity | File |

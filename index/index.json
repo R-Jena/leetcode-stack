@@ -168,6 +168,13 @@
     "file": "Dynamic_Programming/min_changes_to_make_k_semi_palindromes.go"
   },
   {
+    "problem_name": "Maximum Product of Three Elements After One Replacement",
+    "category": "Greedy / Math",
+    "time_complexity": "O(N) -> Single linear pass tracking the top two absolute values.",
+    "space_complexity": "O(1) -> Strictly two register variables (max1, max2). Zero sorting or heap allocations.",
+    "file": "Greedy/maximum_product_of_three_elements_after_one_replacement.go"
+  },
+  {
     "problem_name": "Minimum Number of Food Buckets to Feed the Hamsters",
     "category": "Greedy / Single-Pass Lookahead",
     "time_complexity": "O(N) -> Single read-only linear pass with greedy index jumping.",
