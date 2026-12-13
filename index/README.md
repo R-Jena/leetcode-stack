@@ -627,6 +627,12 @@ Automated problem index categorized by algorithmic taxonomy.
 |---|---|---|---|
 | Minimum Number of Changes to Make Binary String Beautiful | `O(N) -> Pure linear scan jumping 2 bytes at a time.` | `O(1) -> Absolute zero heap allocations, pure CPU register logic.` | [min_changes_to_make_binary_string_beautiful.go](../Strings/min_changes_to_make_binary_string_beautiful.go) |
 
+## Strings / In-Place Byte Manipulation
+
+| Problem | Time Complexity | Space Complexity | File |
+|---|---|---|---|
+| Replace All Digits with Characters | `O(N) -> Single pass stepping by 2 over odd indices only.` | `O(1) -> Fixed [100]byte stack buffer. Zero intermediate heap allocations.` | [replace_all_digits_with_characters.go](../Strings/replace_all_digits_with_characters.go) |
+
 ## Strings / Linear Scan
 
 | Problem | Time Complexity | Space Complexity | File |
