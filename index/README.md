@@ -161,6 +161,12 @@ Automated problem index categorized by algorithmic taxonomy.
 |---|---|---|---|
 | Maximum Item Copies With Free Bonuses | `O(M log M + N * B) -> Harmonic sieve for divisor counts + bounded 0/1 knapsack.` | `O(M + B) -> Strictly stack-allocated fixed arrays ([1501]int). Zero heap allocations.` | [maximum_item_copies_with_free_bonuses.go](../Dynamic_Programming/maximum_item_copies_with_free_bonuses.go) |
 
+## Dynamic Programming / 3-Register State Machine
+
+| Problem | Time Complexity | Space Complexity | File |
+|---|---|---|---|
+| Longest Non-Decreasing Subarray After Replacing at Most One Element | `O(N) -> Single linear pass with Go Bounds Check Elimination (BCE).` | `O(1) -> Strictly three integer registers. Zero prefix/suffix slices or heap allocations.` | [longest_non_decreasing_subarray_after_replacing_at_most_one_element.go](../Dynamic_Programming/longest_non_decreasing_subarray_after_replacing_at_most_one_element.go) |
+
 ## Dynamic Programming / Bit Manipulation
 
 | Problem | Time Complexity | Space Complexity | File |

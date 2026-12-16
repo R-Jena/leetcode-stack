@@ -133,6 +133,13 @@
     "file": "Dynamic_Programming/maximize_consecutive_elements_in_an_array_after_modification.go"
   },
   {
+    "problem_name": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+    "category": "Dynamic Programming / 3-Register State Machine",
+    "time_complexity": "O(N) -> Single linear pass with Go Bounds Check Elimination (BCE).",
+    "space_complexity": "O(1) -> Strictly three integer registers. Zero prefix/suffix slices or heap allocations.",
+    "file": "Dynamic_Programming/longest_non_decreasing_subarray_after_replacing_at_most_one_element.go"
+  },
+  {
     "problem_name": "Maximum Weight 4 Intervals",
     "category": "Dynamic_Programming",
     "time_complexity": "O(N^2)",
