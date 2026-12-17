@@ -171,8 +171,8 @@ Automated problem index categorized by algorithmic taxonomy.
 
 | Problem | Time Complexity | Space Complexity | File |
 |---|---|---|---|
-| Minimum XOR Path in a Grid | `O(m * n * min(1024, path_length)) -> Highly optimized state evaluation using Python's native Hash Sets.` | `O(n * 1024) -> Strictly 1D array of sets. Automatically garbage collected and dynamically sized.` | [min_path_xor_cost.py](../Dynamic_Programming/min_path_xor_cost.py) |
 | Minimum XOR Path in a Grid | `O(m * n * 1024) -> Fully unrolled contiguous memory traversal evaluating all state sets natively.` | `O(n * 1024) -> Strictly stack-allocated C-style arrays. Zero heap allocations. L1/L2 cache optimized.` | [palindrome_path_queries_in_a_tree.go](../Trees/palindrome_path_queries_in_a_tree.go) |
+| Minimum XOR Path in a Grid | `O(m * n * min(1024, path_length)) -> Highly optimized state evaluation using Python's native Hash Sets.` | `O(n * 1024) -> Strictly 1D array of sets. Automatically garbage collected and dynamically sized.` | [min_path_xor_cost.py](../Dynamic_Programming/min_path_xor_cost.py) |
 
 ## Dynamic Programming / Branchless Bit Manipulation
 
@@ -704,6 +704,12 @@ Automated problem index categorized by algorithmic taxonomy.
 | Problem | Time Complexity | Space Complexity | File |
 |---|---|---|---|
 | Subsequence With At Most One Replacement | `O(M) -> Single linear pass over t with immediate early exit once s is matched.` | `O(1) -> Strictly two integer registers (p0, p1). Zero prefix/suffix arrays or heap allocations.` | [subsequence_with_at_most_one_replacement.cpp](../Two_Pointers/subsequence_with_at_most_one_replacement.cpp) |
+
+## Two Pointers / Single-Pass Run Tracking
+
+| Problem | Time Complexity | Space Complexity | File |
+|---|---|---|---|
+| Longest Arithmetic Subarray After Replacing at Most One Element | `O(N) -> Single linear pass tracking maximal arithmetic runs and 1-replacement bridges.` | `O(1) -> Constant scalar variables with rolling run-length history (p1, p2, p3). Zero allocations.` | [longest_arithmetic_subarray_after_replacing_at_most_one_element.go](../Two_Pointers/longest_arithmetic_subarray_after_replacing_at_most_one_element.go) |
 
 ## Two_Pointers
 
