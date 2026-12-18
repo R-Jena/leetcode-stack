@@ -180,6 +180,12 @@ Automated problem index categorized by algorithmic taxonomy.
 |---|---|---|---|
 | Number of Unique Valid Paths (Grid with Mirrors) | `O(m * n) -> Flawless branchless execution. CPU pipelining is never interrupted by if-else jumps.` | `O(1) auxiliary -> Relies on a globally pre-allocated fixed-size array. Zero runtime heap allocations.` | [unique_paths_with_mirrors.go](../Dynamic_Programming/unique_paths_with_mirrors.go) |
 
+## Dynamic Programming / Convex Hull Trick (Vector Lower Hull)
+
+| Problem | Time Complexity | Space Complexity | File |
+|---|---|---|---|
+| Minimum Cost to Divide Array Into Subarrays | `O(N) -> Single pass maintaining a monotonic lower convex hull queue with amortized O(1) pops.` | `O(N) -> Stores lower hull candidate points (preCost[j], dp[j]) in slice q.` | [minimum_cost_to_divide_array_into_subarrays.go](../Dynamic_Programming/minimum_cost_to_divide_array_into_subarrays.go) |
+
 ## Dynamic Programming / In-Place Grid DP
 
 | Problem | Time Complexity | Space Complexity | File |
