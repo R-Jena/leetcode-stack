@@ -681,6 +681,12 @@ Automated problem index categorized by algorithmic taxonomy.
 |---|---|---|---|
 | Remove Outermost Parentheses | `O(N)` | `O(N) - Result string allocation` | [remove_outermost_parentheses.cpp](../Strings/remove_outermost_parentheses.cpp) |
 
+## Strings / Zero-Allocation Prefix Matching
+
+| Problem | Time Complexity | Space Complexity | File |
+|---|---|---|---|
+| Check If String Is a Prefix of Array | `O(N) -> Linear in len(s); exits immediately on first mismatch or full match.` | `O(1) -> Reuses input string backing memory via header reslicing. Zero heap allocations.` | [check_if_string_is_a_prefix_of_array.go](../Strings/check_if_string_is_a_prefix_of_array.go) |
+
 ## Time Wheel / Hierarchical Bitset / Bucket Sort
 
 | Problem | Time Complexity | Space Complexity | File |

@@ -903,6 +903,13 @@
     "file": "Strings/reverse_degree_of_a_string.cpp"
   },
   {
+    "problem_name": "Check If String Is a Prefix of Array",
+    "category": "Strings / Zero-Allocation Prefix Matching",
+    "time_complexity": "O(N) -> Linear in len(s); exits immediately on first mismatch or full match.",
+    "space_complexity": "O(1) -> Reuses input string backing memory via header reslicing. Zero heap allocations.",
+    "file": "Strings/check_if_string_is_a_prefix_of_array.go"
+  },
+  {
     "problem_name": "Calculate Digit Sum of a String",
     "category": "Strings / Byte Manipulation",
     "time_complexity": "O(N log N) -> At each round, the string size shrinks. Max rounds is logarithmic.",
