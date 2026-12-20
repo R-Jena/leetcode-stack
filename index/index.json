@@ -532,6 +532,13 @@
     "file": "Stacks/valid_parentheses.go"
   },
   {
+    "problem_name": "Sum of Subarray Ranges",
+    "category": "Stacks / Dual Monotonic Stack",
+    "time_complexity": "O(N) -> Single linear pass; each index is pushed and popped at most once per stack.",
+    "space_complexity": "O(N) -> Fixed stack-allocated C-arrays (8KB total, L1 cache resident). Zero heap allocations.",
+    "file": "Stacks/sum_of_subarray_ranges.cpp"
+  },
+  {
     "problem_name": "Brace Expansion II",
     "category": "Stack / Parser",
     "time_complexity": "O(N + K log K) - N is string len, K is output size",

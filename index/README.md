@@ -599,6 +599,12 @@ Automated problem index categorized by algorithmic taxonomy.
 | Longest Valid Parentheses | `O(N)` | `O(1)` | [longest_valid_parentheses_stack_bypass.py](../Two_Pointers/longest_valid_parentheses_stack_bypass.py) |
 | Valid Parentheses | `O(N)` | `O(1)` | [valid_parentheses.go](../Stacks/valid_parentheses.go) |
 
+## Stacks / Dual Monotonic Stack
+
+| Problem | Time Complexity | Space Complexity | File |
+|---|---|---|---|
+| Sum of Subarray Ranges | `O(N) -> Single linear pass; each index is pushed and popped at most once per stack.` | `O(N) -> Fixed stack-allocated C-arrays (8KB total, L1 cache resident). Zero heap allocations.` | [sum_of_subarray_ranges.cpp](../Stacks/sum_of_subarray_ranges.cpp) |
+
 ## Stacks / In-Place Two-Pointer Stack
 
 | Problem | Time Complexity | Space Complexity | File |
