@@ -171,8 +171,14 @@ Automated problem index categorized by algorithmic taxonomy.
 
 | Problem | Time Complexity | Space Complexity | File |
 |---|---|---|---|
-| Minimum XOR Path in a Grid | `O(m * n * 1024) -> Fully unrolled contiguous memory traversal evaluating all state sets natively.` | `O(n * 1024) -> Strictly stack-allocated C-style arrays. Zero heap allocations. L1/L2 cache optimized.` | [palindrome_path_queries_in_a_tree.go](../Trees/palindrome_path_queries_in_a_tree.go) |
 | Minimum XOR Path in a Grid | `O(m * n * min(1024, path_length)) -> Highly optimized state evaluation using Python's native Hash Sets.` | `O(n * 1024) -> Strictly 1D array of sets. Automatically garbage collected and dynamically sized.` | [min_path_xor_cost.py](../Dynamic_Programming/min_path_xor_cost.py) |
+| Minimum XOR Path in a Grid | `O(m * n * 1024) -> Fully unrolled contiguous memory traversal evaluating all state sets natively.` | `O(n * 1024) -> Strictly stack-allocated C-style arrays. Zero heap allocations. L1/L2 cache optimized.` | [palindrome_path_queries_in_a_tree.go](../Trees/palindrome_path_queries_in_a_tree.go) |
+
+## Dynamic Programming / Bitset Memoized DFS with Bounds Pruning
+
+| Problem | Time Complexity | Space Complexity | File |
+|---|---|---|---|
+| Check if an Original String Exists Given Two Encoded Strings | `O(N1 * N2 * D) -> D <= 1999 reachable offset range, aggressively pruned via suffix length bounds and letter fast-forwarding.` | `O(N1 * N2 * D / 64) -> Static BSS bitset (~420KB max, partially cleared per call). Zero heap allocations.` | [check_if_an_original_string_exists_given_two_encoded_strings.cpp](../Dynamic_Programming/check_if_an_original_string_exists_given_two_encoded_strings.cpp) |
 
 ## Dynamic Programming / Branchless Bit Manipulation
 
