@@ -171,8 +171,8 @@ Automated problem index categorized by algorithmic taxonomy.
 
 | Problem | Time Complexity | Space Complexity | File |
 |---|---|---|---|
-| Minimum XOR Path in a Grid | `O(m * n * min(1024, path_length)) -> Highly optimized state evaluation using Python's native Hash Sets.` | `O(n * 1024) -> Strictly 1D array of sets. Automatically garbage collected and dynamically sized.` | [min_path_xor_cost.py](../Dynamic_Programming/min_path_xor_cost.py) |
 | Minimum XOR Path in a Grid | `O(m * n * 1024) -> Fully unrolled contiguous memory traversal evaluating all state sets natively.` | `O(n * 1024) -> Strictly stack-allocated C-style arrays. Zero heap allocations. L1/L2 cache optimized.` | [palindrome_path_queries_in_a_tree.go](../Trees/palindrome_path_queries_in_a_tree.go) |
+| Minimum XOR Path in a Grid | `O(m * n * min(1024, path_length)) -> Highly optimized state evaluation using Python's native Hash Sets.` | `O(n * 1024) -> Strictly 1D array of sets. Automatically garbage collected and dynamically sized.` | [min_path_xor_cost.py](../Dynamic_Programming/min_path_xor_cost.py) |
 
 ## Dynamic Programming / Bitset Memoized DFS with Bounds Pruning
 
@@ -319,6 +319,12 @@ Automated problem index categorized by algorithmic taxonomy.
 | Problem | Time Complexity | Space Complexity | File |
 |---|---|---|---|
 | Minimum Sum of Squared Difference | `O(N + max_diff)` | `O(max_diff) - Zero Heap Allocation` | [min_sum_squared_diff.py](../Greedy/min_sum_squared_diff.py) |
+
+## Greedy / Counting Sort
+
+| Problem | Time Complexity | Space Complexity | File |
+|---|---|---|---|
+| Minimum Deletions for At Most K Distinct Characters | `O(N + Sigma) -> Single pass over s plus fixed 26-letter frequency bucketing (zero comparison sorting).` | `O(1) -> Fixed stack-allocated [26]uint8 and [17]uint8 buffers (43 bytes total). Zero heap allocations.` | [min_deletions_for_at_most_k_distinct_chars.go](../Greedy/min_deletions_for_at_most_k_distinct_chars.go) |
 
 ## Greedy / Math
 
