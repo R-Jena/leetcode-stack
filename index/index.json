@@ -217,6 +217,13 @@
     "file": "Dynamic_Programming/unique_paths_with_mirrors.go"
   },
   {
+    "problem_name": "Total Appeal of A String",
+    "category": "Dynamic Programming / Contribution Technique",
+    "time_complexity": "O(N) -> Single linear pass summing each character's unique substring contribution.",
+    "space_complexity": "O(1) -> Fixed stack-allocated int[26] array (104 bytes) for last-seen indices. Zero heap allocations.",
+    "file": "Dynamic_Programming/total_appeal_of_a_string.cpp"
+  },
+  {
     "problem_name": "Distinct Subsequences",
     "category": "Dynamic_Programming",
     "time_complexity": "O(N^2)",

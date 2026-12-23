@@ -186,6 +186,12 @@ Automated problem index categorized by algorithmic taxonomy.
 |---|---|---|---|
 | Number of Unique Valid Paths (Grid with Mirrors) | `O(m * n) -> Flawless branchless execution. CPU pipelining is never interrupted by if-else jumps.` | `O(1) auxiliary -> Relies on a globally pre-allocated fixed-size array. Zero runtime heap allocations.` | [unique_paths_with_mirrors.go](../Dynamic_Programming/unique_paths_with_mirrors.go) |
 
+## Dynamic Programming / Contribution Technique
+
+| Problem | Time Complexity | Space Complexity | File |
+|---|---|---|---|
+| Total Appeal of A String | `O(N) -> Single linear pass summing each character's unique substring contribution.` | `O(1) -> Fixed stack-allocated int[26] array (104 bytes) for last-seen indices. Zero heap allocations.` | [total_appeal_of_a_string.cpp](../Dynamic_Programming/total_appeal_of_a_string.cpp) |
+
 ## Dynamic Programming / Convex Hull Trick (Vector Lower Hull)
 
 | Problem | Time Complexity | Space Complexity | File |
