@@ -481,6 +481,12 @@ Automated problem index categorized by algorithmic taxonomy.
 |---|---|---|---|
 | Minimum Moves to Equal Array Elements II | `O(N log N) -> Execution is dominated by the sorting algorithm. The distance calculation is a pure O(N) scan.` | `O(1) auxiliary -> Relies on in-place sorting and scalar accumulators. Zero extra heap overhead.` | [min_moves_to_equal_array_ii.go](../Math/min_moves_to_equal_array_ii.go) |
 
+## Math / Number Theory
+
+| Problem | Time Complexity | Space Complexity | File |
+|---|---|---|---|
+| Bulb Switcher | `O(1) -> Compiles to a single hardware square-root instruction (SQRTSD).` | `O(1) -> Register-only scalar arithmetic. Zero heap allocations.` | [bulb_switcher.go](../Math/bulb_switcher.go) |
+
 ## Math / Quickselect (Vectorized)
 
 | Problem | Time Complexity | Space Complexity | File |
