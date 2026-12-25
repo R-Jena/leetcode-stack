@@ -490,6 +490,13 @@
     "file": "Math/number_of_commas.py"
   },
   {
+    "problem_name": "Bulb Switcher II",
+    "category": "Math / GF(2) State-Space Reduction",
+    "time_complexity": "O(1) -> Branchless clamp + direct constexpr lookup table indexing.",
+    "space_complexity": "O(1) -> Static 12-byte read-only lookup table. Zero loops or heap allocations.",
+    "file": "Math/bulb_switcher_ii.cpp"
+  },
+  {
     "problem_name": "Count Commas In Line Ii",
     "category": "Math",
     "time_complexity": "O(N)",

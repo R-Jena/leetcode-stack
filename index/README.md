@@ -457,6 +457,12 @@ Automated problem index categorized by algorithmic taxonomy.
 |---|---|---|---|
 | Number of Ways to Reorder Array to Get Same BST | `O(N) - Bare-metal linear pass` | `O(N) - 1D State Tracking Arrays` | [ways_to_reorder_bst.py](../Math/ways_to_reorder_bst.py) |
 
+## Math / GF(2) State-Space Reduction
+
+| Problem | Time Complexity | Space Complexity | File |
+|---|---|---|---|
+| Bulb Switcher II | `O(1) -> Branchless clamp + direct constexpr lookup table indexing.` | `O(1) -> Static 12-byte read-only lookup table. Zero loops or heap allocations.` | [bulb_switcher_ii.cpp](../Math/bulb_switcher_ii.cpp) |
+
 ## Math / Game Theory Simulation
 
 | Problem | Time Complexity | Space Complexity | File |
