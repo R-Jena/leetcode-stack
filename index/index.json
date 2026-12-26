@@ -707,6 +707,13 @@
     "file": "Bit_Manipulation/max_k_to_sort_permutation.go"
   },
   {
+    "problem_name": "Toggle Light Bulbs",
+    "category": "Bit Manipulation / 128-Bit Register Bitset",
+    "time_complexity": "O(N + K) -> Single pass to XOR-toggle bits plus O(K) hardware TZCNT extraction of the K lit bulbs (zero sorting).",
+    "space_complexity": "O(1) -> Fixed 16-byte stack bitset ([2]uint64) and zero-allocation reuse of the input slice backing array.",
+    "file": "Bit_Manipulation/toggle_light_bulbs.go"
+  },
+  {
     "problem_name": "Cinema Seat Allocation",
     "category": "Bit_Manipulation",
     "time_complexity": "O(N)",

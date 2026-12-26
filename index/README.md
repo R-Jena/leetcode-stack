@@ -100,6 +100,12 @@ Automated problem index categorized by algorithmic taxonomy.
 |---|---|---|---|
 | Maximum K to Sort a Permutation | `O(N) -> Pure linear scan with zero-state short-circuiting.` | `O(1) -> Strict constant space using a single scalar accumulator.` | [max_k_to_sort_permutation.go](../Bit_Manipulation/max_k_to_sort_permutation.go) |
 
+## Bit Manipulation / 128-Bit Register Bitset
+
+| Problem | Time Complexity | Space Complexity | File |
+|---|---|---|---|
+| Toggle Light Bulbs | `O(N + K) -> Single pass to XOR-toggle bits plus O(K) hardware TZCNT extraction of the K lit bulbs (zero sorting).` | `O(1) -> Fixed 16-byte stack bitset ([2]uint64) and zero-allocation reuse of the input slice backing array.` | [toggle_light_bulbs.go](../Bit_Manipulation/toggle_light_bulbs.go) |
+
 ## Bit Manipulation / Cycle Sort
 
 | Problem | Time Complexity | Space Complexity | File |
