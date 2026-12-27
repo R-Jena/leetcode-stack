@@ -177,8 +177,8 @@ Automated problem index categorized by algorithmic taxonomy.
 
 | Problem | Time Complexity | Space Complexity | File |
 |---|---|---|---|
-| Minimum XOR Path in a Grid | `O(m * n * 1024) -> Fully unrolled contiguous memory traversal evaluating all state sets natively.` | `O(n * 1024) -> Strictly stack-allocated C-style arrays. Zero heap allocations. L1/L2 cache optimized.` | [palindrome_path_queries_in_a_tree.go](../Trees/palindrome_path_queries_in_a_tree.go) |
 | Minimum XOR Path in a Grid | `O(m * n * min(1024, path_length)) -> Highly optimized state evaluation using Python's native Hash Sets.` | `O(n * 1024) -> Strictly 1D array of sets. Automatically garbage collected and dynamically sized.` | [min_path_xor_cost.py](../Dynamic_Programming/min_path_xor_cost.py) |
+| Minimum XOR Path in a Grid | `O(m * n * 1024) -> Fully unrolled contiguous memory traversal evaluating all state sets natively.` | `O(n * 1024) -> Strictly stack-allocated C-style arrays. Zero heap allocations. L1/L2 cache optimized.` | [palindrome_path_queries_in_a_tree.go](../Trees/palindrome_path_queries_in_a_tree.go) |
 
 ## Dynamic Programming / Bitset Memoized DFS with Bounds Pruning
 
@@ -581,6 +581,12 @@ Automated problem index categorized by algorithmic taxonomy.
 | Problem | Time Complexity | Space Complexity | File |
 |---|---|---|---|
 | Longest Repeat Substr | `O(N)` | `O(1)` | [longest_repeat_substr.go](../Segment_Tree/longest_repeat_substr.go) |
+
+## Simulation / Conditional Branching
+
+| Problem | Time Complexity | Space Complexity | File |
+|---|---|---|---|
+| Traffic Signal State | `O(1) -> At most three scalar integer comparisons with direct interned string returns.` | `O(1) -> Constant space using only pre-interned string literals. Zero runtime allocations.` | [traffic_signal_state.py](../Simulation/traffic_signal_state.py) |
 
 ## Sliding Window
 
