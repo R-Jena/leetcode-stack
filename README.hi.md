@@ -353,7 +353,25 @@ public:
     }
 };
 ```
- 
+
+ **अनुकरण (Simulation) &mdash; नियतात्मक अवस्था-मशीन निष्पादन (Deterministic State-Machine Execution):**
+ ```python
+ # Executes deterministic directional state transitions in O(N) time and O(1) space
+ def simulate_trajectory(commands: str) -> tuple[int, int]:
+     x = y = direction = 0
+     deltas = ((0, 1), (1, 0), (0, -1), (-1, 0))  # N, E, S, W
+     for cmd in commands:
+         if cmd == "L":
+             direction = (direction - 1) & 3
+         elif cmd == "R":
+             direction = (direction + 1) & 3
+         else:
+             dx, dy = deltas[direction]
+             x += dx
+             y += dy
+     return x, y
+     ```
+     
 **खिसकती खिड़की (Sliding Window) &mdash; गतिशील दो-सूचक संकुचन:**
 ```go
 // Maintains variable-size sliding window with frequency bounds; O(N) time, O(K) space
@@ -481,7 +499,7 @@ func maxAreaContainer(height []int) int {
 सभी मॉड्यूल्स को प्रणाली-स्तरीय (system-level) सीमाओं पर सख्त ध्यान केंद्रित करते हुए निर्मित किया गया है:
 * **समय जटिलता (Time Complexity):** न्यूनतम अनंतस्पर्शी ऊपरी सीमा के लिए अनुकूलित।
 * **स्थान जटिलता (Space Complexity):** पूर्णतः यथास्थान (in-place) संशोधनों और शून्य-अतिरिक्त सहायक स्थान आवंटन पर ज़ोर।
-* **वर्गीकरण (Taxonomy):** सरणियाँ (Arrays), पश्चमार्ग-अनुसरण (Backtracking), द्विआधारी खोज (Binary Search), बिट हेरफेर (Bit Manipulation), चक्रीय छँटाई (Cyclic Sort), गतिशील क्रमादेशन (Dynamic Programming), खेल सिद्धांत (Game Theory), आलेख (Graphs), लालची दृष्टिकोण (Greedy), हैशिंग (Hashing), अंतराल (Intervals), श्रृंखलाबद्ध सूचियाँ (Linked Lists), गणित (Math), आव्यूह (Matrices), उपसर्ग योग (Prefix Sum), खंड वृक्ष (Segment Tree), खिसकती खिड़की (Sliding Window), ढेर (Stacks), सूत्र (Strings), वृक्ष (Trees), और दो सूचक (Two Pointers) में व्यापक कवरेज।
+* **वर्गीकरण (Taxonomy):** सरणियाँ (Arrays), पश्चमार्ग-अनुसरण (Backtracking), द्विआधारी खोज (Binary Search), बिट हेरफेर (Bit Manipulation), चक्रीय छँटाई (Cyclic Sort), गतिशील क्रमादेशन (Dynamic Programming), खेल सिद्धांत (Game Theory), आलेख (Graphs), लालची दृष्टिकोण (Greedy), हैशिंग (Hashing), अंतराल (Intervals), श्रृंखलाबद्ध सूचियाँ (Linked Lists), गणित (Math), आव्यूह (Matrices), उपसर्ग योग (Prefix Sum), खंड वृक्ष (Segment Tree), अनुकरण (Simulation), खिसकती खिड़की (Sliding Window), ढेर (Stacks), सूत्र (Strings), वृक्ष (Trees), और दो सूचक (Two Pointers) में व्यापक कवरेज।
 ---
  
 ## स्वचालन पाइपलाइन (Automation Pipeline)

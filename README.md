@@ -356,6 +356,24 @@ public:
 };
 ```
 
+**Simulation &mdash; Deterministic State-Machine Execution:**
+```python
+# Executes deterministic directional state transitions in O(N) time and O(1) space
+def simulate_trajectory(commands: str) -> tuple[int, int]:
+    x = y = direction = 0
+    deltas = ((0, 1), (1, 0), (0, -1), (-1, 0))  # N, E, S, W
+    for cmd in commands:
+        if cmd == "L":
+            direction = (direction - 1) & 3
+        elif cmd == "R":
+            direction = (direction + 1) & 3
+        else:
+            dx, dy = deltas[direction]
+            x += dx
+            y += dy
+    return x, y
+```
+    
 **Sliding Window &mdash; Dynamic Two-Pointer Contraction:**
 ```go
 // Maintains variable-size sliding window with frequency bounds; O(N) time, O(K) space
@@ -483,7 +501,7 @@ func maxAreaContainer(height []int) int {
 All modules are engineered with a strict focus on system-level constraints:
 * **Time Complexity:** Optimized for minimal asymptotic upper bounds.
 * **Space Complexity:** Emphasis on strictly in-place modifications and zero-overhead auxiliary space allocation.
-* **Taxonomy:** Comprehensive coverage across Arrays, Backtracking, Binary Search, Bit Manipulation, Cyclic Sort, Dynamic Programming, Game Theory, Graphs, Greedy, Hashing, Intervals, Linked Lists, Math, Matrices, Prefix Sum, Segment Tree, Sliding Window, Stacks, Strings, Trees, and Two Pointers.
+* **Taxonomy:** Comprehensive coverage across Arrays, Backtracking, Binary Search, Bit Manipulation, Cyclic Sort, Dynamic Programming, Game Theory, Graphs, Greedy, Hashing, Intervals, Linked Lists, Math, Matrices, Prefix Sum, Segment Tree, Simulation, Sliding Window, Stacks, Strings, Trees, and Two Pointers.
 
 ---
 
