@@ -756,6 +756,13 @@
     "file": "Greedy/maximum_product_of_three_elements_after_one_replacement.go"
   },
   {
+    "problem_name": "Minimum Lights to Illuminate a Road",
+    "category": "Greedy / In-Place Bidirectional Sweep",
+    "time_complexity": "O(N) -> Two linear sweeps with early termination when leftward reach covers index 0.",
+    "space_complexity": "O(1) -> In-place sentinel marking (-1) inside the input list. Zero auxiliary arrays or heap allocations.",
+    "file": "Greedy/min_additional_bulbs_to_illuminate_road.py"
+  },
+  {
     "problem_name": "Lexicographically Smallest Valid Sequence",
     "category": "Greedy",
     "time_complexity": "O(N)",

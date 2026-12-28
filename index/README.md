@@ -338,6 +338,12 @@ Automated problem index categorized by algorithmic taxonomy.
 |---|---|---|---|
 | Minimum Deletions for At Most K Distinct Characters | `O(N + Sigma) -> Single pass over s plus fixed 26-letter frequency bucketing (zero comparison sorting).` | `O(1) -> Fixed stack-allocated [26]uint8 and [17]uint8 buffers (43 bytes total). Zero heap allocations.` | [min_deletions_for_at_most_k_distinct_chars.go](../Greedy/min_deletions_for_at_most_k_distinct_chars.go) |
 
+## Greedy / In-Place Bidirectional Sweep
+
+| Problem | Time Complexity | Space Complexity | File |
+|---|---|---|---|
+| Minimum Lights to Illuminate a Road | `O(N) -> Two linear sweeps with early termination when leftward reach covers index 0.` | `O(1) -> In-place sentinel marking (-1) inside the input list. Zero auxiliary arrays or heap allocations.` | [min_additional_bulbs_to_illuminate_road.py](../Greedy/min_additional_bulbs_to_illuminate_road.py) |
+
 ## Greedy / Math
 
 | Problem | Time Complexity | Space Complexity | File |
