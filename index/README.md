@@ -177,8 +177,8 @@ Automated problem index categorized by algorithmic taxonomy.
 
 | Problem | Time Complexity | Space Complexity | File |
 |---|---|---|---|
-| Minimum XOR Path in a Grid | `O(m * n * min(1024, path_length)) -> Highly optimized state evaluation using Python's native Hash Sets.` | `O(n * 1024) -> Strictly 1D array of sets. Automatically garbage collected and dynamically sized.` | [min_path_xor_cost.py](../Dynamic_Programming/min_path_xor_cost.py) |
 | Minimum XOR Path in a Grid | `O(m * n * 1024) -> Fully unrolled contiguous memory traversal evaluating all state sets natively.` | `O(n * 1024) -> Strictly stack-allocated C-style arrays. Zero heap allocations. L1/L2 cache optimized.` | [palindrome_path_queries_in_a_tree.go](../Trees/palindrome_path_queries_in_a_tree.go) |
+| Minimum XOR Path in a Grid | `O(m * n * min(1024, path_length)) -> Highly optimized state evaluation using Python's native Hash Sets.` | `O(n * 1024) -> Strictly 1D array of sets. Automatically garbage collected and dynamically sized.` | [min_path_xor_cost.py](../Dynamic_Programming/min_path_xor_cost.py) |
 
 ## Dynamic Programming / Bitmask DAG + Twin-Symmetry Pruning
 
@@ -394,6 +394,12 @@ Automated problem index categorized by algorithmic taxonomy.
 | Group Anagrams | `O(N)` | `O(1)` | [group_anagrams.py](../Hashing/group_anagrams.py) |
 | Two Sum | `O(N)` | `O(N)` | [two_sum.py](../Hashing/two_sum.py) |
 | Valid Sudoku | `O(N)` | `O(1)` | [valid_sudoku.py](../Hashing/valid_sudoku.py) |
+
+## Hashing / Generation-Packed Open Addressing
+
+| Problem | Time Complexity | Space Complexity | File |
+|---|---|---|---|
+| Kth Distinct String in an Array | `O(N * L) -> Single pass with 25-bit integer packing (L <= 5) and O(1) slot-cached lookup on pass 2 (early exit if distinct < k).` | `O(1) -> Static 10KB BSS buffers ([2048]uint32 table + [1000]uint16 slot cache). Zero heap allocations and amortized zero clearing.` | [kth_distinct_string_in_an_array.go](../Hashing/kth_distinct_string_in_an_array.go) |
 
 ## Intervals
 
