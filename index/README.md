@@ -177,8 +177,8 @@ Automated problem index categorized by algorithmic taxonomy.
 
 | Problem | Time Complexity | Space Complexity | File |
 |---|---|---|---|
-| Minimum XOR Path in a Grid | `O(m * n * 1024) -> Fully unrolled contiguous memory traversal evaluating all state sets natively.` | `O(n * 1024) -> Strictly stack-allocated C-style arrays. Zero heap allocations. L1/L2 cache optimized.` | [palindrome_path_queries_in_a_tree.go](../Trees/palindrome_path_queries_in_a_tree.go) |
 | Minimum XOR Path in a Grid | `O(m * n * min(1024, path_length)) -> Highly optimized state evaluation using Python's native Hash Sets.` | `O(n * 1024) -> Strictly 1D array of sets. Automatically garbage collected and dynamically sized.` | [min_path_xor_cost.py](../Dynamic_Programming/min_path_xor_cost.py) |
+| Minimum XOR Path in a Grid | `O(m * n * 1024) -> Fully unrolled contiguous memory traversal evaluating all state sets natively.` | `O(n * 1024) -> Strictly stack-allocated C-style arrays. Zero heap allocations. L1/L2 cache optimized.` | [palindrome_path_queries_in_a_tree.go](../Trees/palindrome_path_queries_in_a_tree.go) |
 
 ## Dynamic Programming / Bitmask DAG + Twin-Symmetry Pruning
 
@@ -317,6 +317,12 @@ Automated problem index categorized by algorithmic taxonomy.
 | Problem | Time Complexity | Space Complexity | File |
 |---|---|---|---|
 | Count Islands With Total Value Divisible by K | `O(m * n) -> Pure bare-metal iterative traversal. Bypasses all recursive call stack allocations.` | `O(m * n) worst-case for the stack slice, but completely eliminates deep recursion memory bloat. Immediate sinking prevents duplicate pushes.` | [count_islands_with_total_value_divisible_by_k.go](../Graphs/count_islands_with_total_value_divisible_by_k.go) |
+
+## Graphs / O(1) Star-Invariant Intersection
+
+| Problem | Time Complexity | Space Complexity | File |
+|---|---|---|---|
+| Find Center of Star Graph | `O(1) -> At most two integer comparisons across the first two edges; ignores remaining N-3 edges.` | `O(1) -> Register-only slice header and scalar loads with BCE. Zero heap allocations.` | [find_center_of_star_graph.go](../Graphs/find_center_of_star_graph.go) |
 
 ## Greedy
 
