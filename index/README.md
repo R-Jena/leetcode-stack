@@ -84,6 +84,12 @@ Automated problem index categorized by algorithmic taxonomy.
 |---|---|---|---|
 | Ugly Number III | `O(log(2 * 10^9)) -> At most 31 binary search iterations with O(1) inclusion-exclusion.` | `O(1) -> Strictly 64-bit CPU registers. Absolute zero heap allocations.` | [ugly_number_iii.cpp](../Binary_Search/ugly_number_iii.cpp) |
 
+## Binary Search / Monotonic Predicate Lower Bound
+
+| Problem | Time Complexity | Space Complexity | File |
+|---|---|---|---|
+| First Bad Version | `O(log N) -> At most ceil(log2(N)) API calls (<= 31 for N <= 2^31 - 1); 0 calls when N == 1.` | `O(1) -> Scalar register-equivalent locals only. Zero heap allocations.` | [first_bad_version.py](../Binary_Search/first_bad_version.py) |
+
 ## Binary_Search
 
 | Problem | Time Complexity | Space Complexity | File |
@@ -177,8 +183,8 @@ Automated problem index categorized by algorithmic taxonomy.
 
 | Problem | Time Complexity | Space Complexity | File |
 |---|---|---|---|
-| Minimum XOR Path in a Grid | `O(m * n * min(1024, path_length)) -> Highly optimized state evaluation using Python's native Hash Sets.` | `O(n * 1024) -> Strictly 1D array of sets. Automatically garbage collected and dynamically sized.` | [min_path_xor_cost.py](../Dynamic_Programming/min_path_xor_cost.py) |
 | Minimum XOR Path in a Grid | `O(m * n * 1024) -> Fully unrolled contiguous memory traversal evaluating all state sets natively.` | `O(n * 1024) -> Strictly stack-allocated C-style arrays. Zero heap allocations. L1/L2 cache optimized.` | [palindrome_path_queries_in_a_tree.go](../Trees/palindrome_path_queries_in_a_tree.go) |
+| Minimum XOR Path in a Grid | `O(m * n * min(1024, path_length)) -> Highly optimized state evaluation using Python's native Hash Sets.` | `O(n * 1024) -> Strictly 1D array of sets. Automatically garbage collected and dynamically sized.` | [min_path_xor_cost.py](../Dynamic_Programming/min_path_xor_cost.py) |
 
 ## Dynamic Programming / Bitmask DAG + Twin-Symmetry Pruning
 
