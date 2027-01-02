@@ -336,6 +336,13 @@
     "file": "Prefix_Sum/smallest_stable_index.go"
   },
   {
+    "problem_name": "Second Largest Digit in a String",
+    "category": "Strings / 10-Bit Register Bitmask",
+    "time_complexity": "O(N) -> Single byte scan with O(1) short-circuit on {'8', '9'}, followed by two hardware BSR/LZCNT ops.",
+    "space_complexity": "O(1) -> Single uint16 register bitmask. Zero heap allocations and zero sorting.",
+    "file": "Strings/2nd_largest_digit_in_a_string.go"
+  },
+  {
     "problem_name": "Minimum Number of Changes to Make Binary String Beautiful",
     "category": "Strings / Greedy Optimization",
     "time_complexity": "O(N) -> Pure linear scan jumping 2 bytes at a time.",

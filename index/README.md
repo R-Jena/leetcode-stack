@@ -705,6 +705,12 @@ Automated problem index categorized by algorithmic taxonomy.
 | Wildcard Matching | `O(N)` | `O(1)` | [wildcard_matching.cpp](../Strings/wildcard_matching.cpp) |
 | Zigzag Conversion | `O(N)` | `O(1)` | [zigzag_conversion.cpp](../Strings/zigzag_conversion.cpp) |
 
+## Strings / 10-Bit Register Bitmask
+
+| Problem | Time Complexity | Space Complexity | File |
+|---|---|---|---|
+| Second Largest Digit in a String | `O(N) -> Single byte scan with O(1) short-circuit on {'8', '9'}, followed by two hardware BSR/LZCNT ops.` | `O(1) -> Single uint16 register bitmask. Zero heap allocations and zero sorting.` | [2nd_largest_digit_in_a_string.go](../Strings/2nd_largest_digit_in_a_string.go) |
+
 ## Strings / Byte Manipulation
 
 | Problem | Time Complexity | Space Complexity | File |
